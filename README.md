@@ -1,4 +1,4 @@
-# iDNA_GAT reproducibility workflow
+# iDNA_GAT workflow
 
 This directory contains the model, data loader, 17 benchmark workbooks, the
 provided train/test CSV splits, and the reported prediction and confusion
