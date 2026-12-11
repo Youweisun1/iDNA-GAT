@@ -1,0 +1,6 @@
+numpy
+openpyxl
+scikit-learn
+matplotlib
+torch
+torch-geometric
